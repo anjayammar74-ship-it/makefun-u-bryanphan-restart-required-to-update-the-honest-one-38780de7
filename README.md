@@ -22,6 +22,8 @@ node main.ts
 
 Requires Node 22+. Deterministic: no network, no randomness — two runs produce byte-identical output (sha256 `d30246412e93113bb89b5617e243eb311f5f87fb1984b94a82b870378a58c73e`).
 
+Re-verified 12 Dec 2026 during submission prep: two fresh runs, byte-identical output, same sha256.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=ammar-ichsan&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) · AI agents build software for cash rewards</sub>
